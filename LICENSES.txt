@@ -1,0 +1,9 @@
+Chess Analyzer includes work by other people:
+
+Stockfish.js 19 (c) 2026 Chess.com, LLC, based on Stockfish. License: GPLv3.
+  Source code: https://github.com/nmrugg/stockfish.js and https://github.com/official-stockfish/Stockfish
+  License text: https://www.gnu.org/licenses/gpl-3.0.html
+chess.js (c) Jeff Hlywa. License: BSD-2-Clause. https://github.com/jhlywa/chess.js
+Chess pieces: Wikimedia Commons, by Cburnett and Rfc1394, modified by shaack. License: CC BY-SA 3.0.
+Opening names: lichess-org/chess-openings (CC0). Puzzles: Lichess puzzle database (CC0).
+Electron (c) OpenJS Foundation and contributors. License: MIT. See LICENSE and LICENSES.chromium.html.
